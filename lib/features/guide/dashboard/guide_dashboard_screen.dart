@@ -38,7 +38,7 @@ class GuideDashboardScreen extends StatelessWidget {
                     children: [
                       Text('Welcome back',
                           style: TextStyle(color: AppColors.textGrey, fontSize: 13)),
-                      Text('Hamza Khan',
+                      Text('Amjad & Umair',
                           style: TextStyle(fontSize: 22, fontWeight: FontWeight.w600)),
                     ],
                   ),

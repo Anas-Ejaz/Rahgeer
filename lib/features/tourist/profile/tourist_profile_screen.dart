@@ -25,15 +25,15 @@ class TouristProfileScreen extends StatelessWidget {
           children: [
             Row(
               children: [
-                const InitialsAvatar(name: 'Ali Hassan', size: 64),
+                const InitialsAvatar(name: 'Anas', size: 64),
                 const SizedBox(width: 14),
                 const Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('Ali Hassan',
+                      Text('Muhammad Anas',
                           style: TextStyle(fontSize: 22, fontWeight: FontWeight.w600)),
-                      Text('ali@email.com', style: TextStyle(color: AppColors.textGrey)),
+                      Text('anas@email.com', style: TextStyle(color: AppColors.textGrey)),
                     ],
                   ),
                 ),

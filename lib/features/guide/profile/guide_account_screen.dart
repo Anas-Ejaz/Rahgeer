@@ -19,9 +19,9 @@ class GuideAccountScreen extends StatelessWidget {
             const Center(
               child: Column(
                 children: [
-                  InitialsAvatar(name: 'Hamza Khan', size: 96),
+                  InitialsAvatar(name: 'Amjad & Umair', size: 96),
                   SizedBox(height: 12),
-                  Text('Hamza Khan',
+                  Text('Amjad & Umair',
                       style: TextStyle(fontSize: 24, fontWeight: FontWeight.w600)),
                   SizedBox(height: 4),
                   Row(

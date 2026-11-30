@@ -46,7 +46,7 @@ class _TouristHomeScreenState extends State<TouristHomeScreen> {
               child: Row(
                 children: [
                   const Expanded(
-                    child: Text('Hi, Ali', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w500)),
+                    child: Text('Hi, Anas', style: TextStyle(fontSize: 28, fontWeight: FontWeight.w500)),
                   ),
                   CircleIconButton(
                       icon: Icons.notifications_none_rounded, showDot: true, onTap: () {}),
